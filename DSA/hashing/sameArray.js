@@ -36,6 +36,8 @@ for(let i = 0;i<arr2.length;i++){
 
 console.log(sameArray(arr1,arr2));
 
+
+
 console.log(sameArray([1, 2, 3, 2],[2, 1, 2, 4]));
 
  
