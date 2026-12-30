@@ -7,3 +7,6 @@ for (let i = 0; i < arr.length-1; i++) {
 arr[arr.length-1] = copy;
 
 console.log(arr);
+
+
+
