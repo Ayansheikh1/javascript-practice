@@ -2,7 +2,7 @@
 let arr = [10, 20, 60, 90, 4, 8, 4, 100];
 
 // Assume first two elements as minimum and second minimum
-let min = Math.min(arr[0], arr[1]);
+let min = Math.min(arr[0], arr[1]); // also -Infinity
 let sMin = Math.max(arr[0], arr[1]);
 
 // Loop starts from index 2
